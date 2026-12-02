@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.recordari-labs/audeo",
+  "name": "ai.recordari/audeo",
   "title": "Audeo by Recordari",
   "description": "Transcribes calls, meetings and messages, and delivers structured conversation data over MCP.",
   "version": "1.0.0",

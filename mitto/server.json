@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.recordari-labs/mitto",
+  "name": "ai.recordari/mitto",
   "title": "Mitto by Recordari",
   "description": "Gathers leads from multiple sources and runs AI email and voice campaigns over MCP.",
   "version": "1.0.0",
