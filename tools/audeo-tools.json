@@ -1,0 +1,121 @@
+{
+  "product": "audeo",
+  "endpoint": "https://api.recordari.ai/api/v1/mcp",
+  "source": "https://docs.recordari.ai/en/guia-api/mcp-server",
+  "origin": "docs",
+  "tool_count": 18,
+  "tools": [
+    {
+      "name": "get_interaction",
+      "description": "Gets an interaction by ID",
+      "group": "interactions",
+      "scope": "interactions:read",
+      "notes": "Requires the interactions:read scope."
+    },
+    {
+      "name": "list_interactions",
+      "description": "Lists interactions",
+      "group": "interactions",
+      "scope": "interactions:read",
+      "notes": "Requires the interactions:read scope."
+    },
+    {
+      "name": "get_interaction_extractions",
+      "description": "Structured extractions from an interaction",
+      "group": "interactions",
+      "scope": "interactions:read",
+      "notes": "Requires the interactions:read scope."
+    },
+    {
+      "name": "get_interaction_utterances",
+      "description": "Transcript utterances of an interaction",
+      "group": "interactions",
+      "scope": "interactions:read",
+      "notes": "Requires the interactions:read scope."
+    },
+    {
+      "name": "search_meetings",
+      "description": "Searches video calls and in-person meetings by text in titles and/or transcripts (Full Text Search).",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "search_meetings_semantic",
+      "description": "Same pipeline as the platform agent: embeddings in summary and transcript, composite subqueries, mandatory FGA.",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "search_memory_statements",
+      "description": "Semantic search on CRM statements (person_fact) with evidenceQuote.",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "list_meetings",
+      "description": "Lists video calls and in-person meetings with structured filters (excludes phone calls).",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "get_meeting_transcript",
+      "description": "Gets the detailed transcript with speaker attribution (meeting or call).",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "get_meeting_summary",
+      "description": "Gets the AI-generated summary: text (summaryText), action items (actionItems / next_steps), and depending on the type, topics/highlights (meetings) or call insights (calls).",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "get_meeting_details",
+      "description": "Gets full details of a meeting (metadata + transcript + summary).",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "find_meetings_by_participant",
+      "description": "Finds meetings where a specific person participated.",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "list_calls",
+      "description": "Lists only phone calls (phonecall), with filters by date, title, participants, direction, and numbers.",
+      "group": "calls",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "search_calls",
+      "description": "Search in titles and/or transcripts only for phone calls.",
+      "group": "calls",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "find_calls_by_participant",
+      "description": "Same as find_meetings_by_participant but only for phone calls, with the same extra filters as list_calls (titleFilter, sortOrder, direction, numbers).",
+      "group": "calls",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "get_meeting_action_items",
+      "description": "Returns the structured next steps from the AI summary for a meeting or call ID.",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "get_meetings_statistics",
+      "description": "Totals, average durations by activity type, and top participants (limited sample).",
+      "group": "meetings",
+      "scope": "meetings:read"
+    },
+    {
+      "name": "build_platform_link",
+      "description": "Returns an absolute URL to open a resource in the web app (same tenant as the request).",
+      "group": "meetings",
+      "scope": "meetings:read"
+    }
+  ]
+}

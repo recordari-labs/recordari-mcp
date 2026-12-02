@@ -1,0 +1,417 @@
+{
+  "product": "mitto",
+  "endpoint": "https://api.recordari.ai/api/v1/mitto/mcp",
+  "source": "https://docs.recordari.ai/en/mitto/guia-api/mcp",
+  "origin": "docs",
+  "tool_count": 68,
+  "tools": [
+    {
+      "name": "list_prospects",
+      "description": "Lists prospects; filter by list or search by name, company, or email",
+      "group": "prospects-and-lists",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "get_prospect",
+      "description": "One prospect: data, fit with each segment, lists, campaigns, and custom fields",
+      "group": "prospects-and-lists",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "get_prospect_history",
+      "description": "The agent's plan for that person, what it needs from a teammate, and everything that has happened",
+      "group": "prospects-and-lists",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "list_pending_actions",
+      "description": "What the agent expects from your team across all campaigns (reviews and tasks), with suggestions",
+      "group": "prospects-and-lists",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "list_prospect_lists",
+      "description": "Lists with their number of people",
+      "group": "prospects-and-lists",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "get_prospect_list",
+      "description": "Lists with their number of people",
+      "group": "prospects-and-lists",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "create_prospect",
+      "description": "Adds a person",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "update_prospect",
+      "description": "Changes their data",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "delete_prospects",
+      "description": "Deletes prospects from the workspace",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "import_prospects",
+      "description": "Imports up to 5,000 people to an existing or new list",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "set_prospect_control",
+      "description": "Takes control of a prospect (human) or returns it to the campaigns (agent)",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "create_prospect_list",
+      "description": "Creates, renames, or deletes a list (people remain)",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "update_prospect_list",
+      "description": "Creates, renames, or deletes a list (people remain)",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "delete_prospect_list",
+      "description": "Creates, renames, or deletes a list (people remain)",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "add_prospects_to_list",
+      "description": "Adds or removes prospects from a list",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "remove_prospects_from_list",
+      "description": "Adds or removes prospects from a list",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "find_contact_data",
+      "description": "Finds email and phone for prospects via their LinkedIn (spends credits)",
+      "group": "prospects-and-lists",
+      "scope": "prospects:discover"
+    },
+    {
+      "name": "reclassify_prospects",
+      "description": "Re-scores prospects against all segments (all or only missing ones, missing)",
+      "group": "prospects-and-lists",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "list_segments",
+      "description": "Segments (ideal customer profiles) and their criteria",
+      "group": "segments-and-discovery",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "get_segment",
+      "description": "Segments (ideal customer profiles) and their criteria",
+      "group": "segments-and-discovery",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "draft_segment_from_website",
+      "description": "Reads a website and proposes a segment, without saving it",
+      "group": "segments-and-discovery",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "create_segment",
+      "description": "Creates, edits, or deletes a segment",
+      "group": "segments-and-discovery",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "update_segment",
+      "description": "Creates, edits, or deletes a segment",
+      "group": "segments-and-discovery",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "delete_segment",
+      "description": "Creates, edits, or deletes a segment",
+      "group": "segments-and-discovery",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "get_discovery_pricing",
+      "description": "Credits per person found",
+      "group": "segments-and-discovery",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "start_discovery",
+      "description": "Searches for people for a segment and prepares a preview (no charge)",
+      "group": "segments-and-discovery",
+      "scope": "prospects:discover"
+    },
+    {
+      "name": "get_discovery_run",
+      "description": "Preview, cost, and progress of a search",
+      "group": "segments-and-discovery",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "list_discovery_runs",
+      "description": "Preview, cost, and progress of a search",
+      "group": "segments-and-discovery",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "approve_discovery_run",
+      "description": "Approves the search: reserves credits and imports to the list",
+      "group": "segments-and-discovery",
+      "scope": "prospects:discover"
+    },
+    {
+      "name": "discard_discovery_run",
+      "description": "Discards the preview",
+      "group": "segments-and-discovery",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "list_do_not_contact",
+      "description": "Do-not-contact list",
+      "group": "do-not-contact",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "add_to_do_not_contact",
+      "description": "Adds emails, domains, or LinkedIn profiles",
+      "group": "do-not-contact",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "remove_from_do_not_contact",
+      "description": "Removes an entry from the list",
+      "group": "do-not-contact",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "list_linkedin_watched_profiles",
+      "description": "Watched profiles (teammates, competitors, influencers) and how many people interact",
+      "group": "linkedin",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "watch_linkedin_profile",
+      "description": "Starts watching a profile or company page; with enrich it searches for email and phone for each person (spends credits)",
+      "group": "linkedin",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "stop_watching_linkedin_profile",
+      "description": "Stops watching it (people remain as prospects)",
+      "group": "linkedin",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "list_linkedin_engagements",
+      "description": "Latest reactions and comments, with who each person is",
+      "group": "linkedin",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "list_campaigns",
+      "description": "Campaigns with status, channels, sequence, and results",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "get_campaign",
+      "description": "Campaigns with status, channels, sequence, and results",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "get_campaign_activity",
+      "description": "Latest emails, replies, calls, meetings, and bounces",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "get_campaign_pulse",
+      "description": "If the agent is actually working: what's next, what's delayed, who is waiting for a person",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "preview_campaign",
+      "description": "What it would do with up to 4 people (plan and personalized emails), without contacting anyone",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "create_campaign",
+      "description": "Creates (as draft) or edits a campaign: audience, Autopilot or sequence, channels, voice, domain, agent",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "update_campaign",
+      "description": "Creates (as draft) or edits a campaign: audience, Autopilot or sequence, channels, voice, domain, agent",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "duplicate_campaign",
+      "description": "Copies or deletes a campaign",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "delete_campaign",
+      "description": "Copies or deletes a campaign",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "activate_campaign",
+      "description": "Activates (same checks as the application) or pauses",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "pause_campaign",
+      "description": "Activates (same checks as the application) or pauses",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "relaunch_campaign_sequences",
+      "description": "Restarts the current sequence for some prospects, from now on (e.g., after fixing a voice agent).",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "run_enrollment_next_step",
+      "description": "Executes the next pending step for a prospect immediately (the enrollmentId comes from get_campaign_pulse); the campaign must be active",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "list_inbox",
+      "description": "Replies and finished calls, from newest to oldest",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "reply_in_inbox",
+      "description": "Replies to a prospect in the same email thread",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "list_brand_voices",
+      "description": "Brand voices",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "get_brand_voice",
+      "description": "Brand voices",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "create_brand_voice",
+      "description": "Creates, edits, or deletes a brand voice",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "update_brand_voice",
+      "description": "Creates, edits, or deletes a brand voice",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "delete_brand_voice",
+      "description": "Creates, edits, or deletes a brand voice",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "list_sending_domains",
+      "description": "Sending domains with their DNS, verification, and warming",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "get_sending_domain",
+      "description": "Sending domains with their DNS, verification, and warming",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "add_sending_domain",
+      "description": "Adds a domain (returns DNS), verifies it, or removes it",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "verify_sending_domain",
+      "description": "Adds a domain (returns DNS), verifies it, or removes it",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "remove_sending_domain",
+      "description": "Adds a domain (returns DNS), verifies it, or removes it",
+      "group": "campaigns-and-inbox",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "list_voice_agents",
+      "description": "Agents, with their prompt, first message, and tools",
+      "group": "voice-agents",
+      "scope": "voice-agents:read"
+    },
+    {
+      "name": "get_voice_agent",
+      "description": "Agents, with their prompt, first message, and tools",
+      "group": "voice-agents",
+      "scope": "voice-agents:read"
+    },
+    {
+      "name": "list_voice_agent_calls",
+      "description": "Calls from an agent; transcript only if requested (includeTranscript)",
+      "group": "voice-agents",
+      "scope": "voice-agents:read"
+    },
+    {
+      "name": "list_phone_numbers",
+      "description": "Numbers from which agents call",
+      "group": "voice-agents",
+      "scope": "voice-agents:read"
+    },
+    {
+      "name": "update_voice_agent",
+      "description": "Edits prompt, first message, number, schedule, or status (syncs with ElevenLabs)",
+      "group": "voice-agents",
+      "scope": "voice-agents:write"
+    },
+    {
+      "name": "start_voice_agent_test_call",
+      "description": "The agent calls a number now, as a test",
+      "group": "voice-agents",
+      "scope": "voice-agents:write"
+    }
+  ]
+}

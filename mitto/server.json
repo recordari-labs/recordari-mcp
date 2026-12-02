@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.recordari-labs/mitto",
+  "title": "Mitto by Recordari",
+  "description": "Gathers leads from multiple sources and runs AI email and voice campaigns over MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://recordari.ai/en/mitto",
+  "repository": {
+    "url": "https://github.com/recordari-labs/recordari-mcp",
+    "source": "github",
+    "subfolder": "mitto"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/recordari-labs/recordari-mcp/main/assets/mitto-icon-256.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.recordari.ai/api/v1/mitto/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "Mitto API key (create a key in Mitto, then copy the config from Mitto Settings \u2192 MCP). Not required for OAuth clients, which send Authorization: Bearer after the consent flow. Use the lowercase header name documented for Mitto.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

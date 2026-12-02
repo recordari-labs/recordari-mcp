@@ -1,0 +1,8 @@
+.env
+.env.*
+*.pem
+mcp-registry-auth
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

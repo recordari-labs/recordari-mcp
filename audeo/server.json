@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.recordari-labs/audeo",
+  "title": "Audeo by Recordari",
+  "description": "Transcribes calls, meetings and messages, and delivers structured conversation data over MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://recordari.ai/en/audeo",
+  "repository": {
+    "url": "https://github.com/recordari-labs/recordari-mcp",
+    "source": "github",
+    "subfolder": "audeo"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/recordari-labs/recordari-mcp/main/assets/audeo-icon-256.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.recordari.ai/api/v1/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Audeo API key (administrators create keys in Audeo Settings > Developers > API Keys). Not required for OAuth clients, which send Authorization: Bearer after the consent flow.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
