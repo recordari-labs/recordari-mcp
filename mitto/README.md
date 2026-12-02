@@ -27,7 +27,7 @@ Mitto is agent-first: it works over MCP with Claude, ChatGPT, Gemini, Grok, Curs
 | URL | `https://api.recordari.ai/api/v1/mitto/mcp` |
 | Transport | Streamable HTTP (JSON-RPC 2.0) |
 | Docs | [Mitto MCP server](https://docs.recordari.ai/en/mitto/guia-api/mcp) |
-| Registry metadata | [`server.json`](server.json) (name: `io.github.recordari-labs/mitto`) |
+| Registry metadata | [`server.json`](server.json) (name: `ai.recordari/mitto`) |
 | In-app | Mitto Settings → MCP (`/settings/mcp`), on plans that include MCP |
 
 `GET` on the same URL returns the tools your credential can use, with JSON Schema. `POST` is the MCP protocol endpoint.

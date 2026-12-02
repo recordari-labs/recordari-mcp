@@ -27,7 +27,7 @@ Audeo is used by sales, support, account teams, supplier conversations, internal
 | URL | `https://api.recordari.ai/api/v1/mcp` |
 | Transport | Streamable HTTP (JSON-RPC 2.0) |
 | Docs | [Audeo MCP server](https://docs.recordari.ai/en/guia-api/mcp-server) · [Quickstart](https://docs.recordari.ai/en/guia-api/mcp-quickstart) |
-| Registry metadata | [`server.json`](server.json) (name: `io.github.recordari-labs/audeo`) |
+| Registry metadata | [`server.json`](server.json) (name: `ai.recordari/audeo`) |
 
 `GET https://api.recordari.ai/api/v1/mcp` is a convenience REST endpoint that returns the tools available for your credential, with input schemas. `POST` to the same URL is the MCP protocol endpoint that clients use.
 
