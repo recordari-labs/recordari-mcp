@@ -3,415 +3,493 @@
   "endpoint": "https://api.recordari.ai/api/v1/mitto/mcp",
   "source": "https://docs.recordari.ai/en/mitto/guia-api/mcp",
   "origin": "docs",
-  "tool_count": 68,
+  "tool_count": 81,
   "tools": [
     {
       "name": "list_prospects",
-      "description": "Lists prospects; filter by list or search by name, company, or email",
-      "group": "prospects-and-lists",
+      "description": "List the workspace prospects (people), newest first.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "get_prospect",
-      "description": "One prospect: data, fit with each segment, lists, campaigns, and custom fields",
-      "group": "prospects-and-lists",
-      "scope": "prospects:read"
-    },
-    {
-      "name": "get_prospect_history",
-      "description": "The agent's plan for that person, what it needs from a teammate, and everything that has happened",
-      "group": "prospects-and-lists",
-      "scope": "prospects:read"
-    },
-    {
-      "name": "list_pending_actions",
-      "description": "What the agent expects from your team across all campaigns (reviews and tasks), with suggestions",
-      "group": "prospects-and-lists",
-      "scope": "prospects:read"
-    },
-    {
-      "name": "list_prospect_lists",
-      "description": "Lists with their number of people",
-      "group": "prospects-and-lists",
-      "scope": "prospects:read"
-    },
-    {
-      "name": "get_prospect_list",
-      "description": "Lists with their number of people",
-      "group": "prospects-and-lists",
+      "description": "Get one prospect: contact data, fit with each segment, lists, campaigns and custom fields.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "create_prospect",
-      "description": "Adds a person",
-      "group": "prospects-and-lists",
-      "scope": "prospects:write"
-    },
-    {
-      "name": "update_prospect",
-      "description": "Changes their data",
-      "group": "prospects-and-lists",
-      "scope": "prospects:write"
-    },
-    {
-      "name": "delete_prospects",
-      "description": "Deletes prospects from the workspace",
-      "group": "prospects-and-lists",
+      "description": "Add one person to the workspace.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "import_prospects",
-      "description": "Imports up to 5,000 people to an existing or new list",
-      "group": "prospects-and-lists",
+      "description": "Import up to 5,000 people into an existing list (listId) or a new one (listName).",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "set_prospect_control",
-      "description": "Takes control of a prospect (human) or returns it to the campaigns (agent)",
-      "group": "prospects-and-lists",
+      "description": "Take a prospect over ('human': campaigns stop acting on them) or hand them back ('agent').",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
-      "name": "create_prospect_list",
-      "description": "Creates, renames, or deletes a list (people remain)",
-      "group": "prospects-and-lists",
-      "scope": "prospects:write"
+      "name": "list_prospect_lists",
+      "description": "List the prospect lists with how many people each has, and how many with email or phone.",
+      "group": "Tools",
+      "scope": "prospects:read"
     },
     {
-      "name": "update_prospect_list",
-      "description": "Creates, renames, or deletes a list (people remain)",
-      "group": "prospects-and-lists",
-      "scope": "prospects:write"
-    },
-    {
-      "name": "delete_prospect_list",
-      "description": "Creates, renames, or deletes a list (people remain)",
-      "group": "prospects-and-lists",
-      "scope": "prospects:write"
+      "name": "get_prospect_list",
+      "description": "Get one prospect list with its counts.",
+      "group": "Tools",
+      "scope": "prospects:read"
     },
     {
       "name": "add_prospects_to_list",
-      "description": "Adds or removes prospects from a list",
-      "group": "prospects-and-lists",
+      "description": "Add existing prospects to a list.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
-      "name": "remove_prospects_from_list",
-      "description": "Adds or removes prospects from a list",
-      "group": "prospects-and-lists",
+      "name": "get_prospect_history",
+      "description": "One prospect's story: the agent's plan for them, what it needs from a teammate, and everything that happened (emails and opens, replies, calls, decisions).",
+      "group": "Tools",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "list_pending_actions",
+      "description": "What Mitto is waiting on a teammate for: reviews and tasks on prospects in campaigns (approve a reply, make a call, decide what to do), oldest first, with the prospect, the campaign and what Mitto suggests.",
+      "group": "Tools",
+      "scope": "prospects:read"
+    },
+    {
+      "name": "update_prospect",
+      "description": "Change a prospect's data (only the fields sent).",
+      "group": "Tools",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "delete_prospects",
+      "description": "Delete prospects from the workspace, their lists and their campaigns.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "find_contact_data",
-      "description": "Finds email and phone for prospects via their LinkedIn (spends credits)",
-      "group": "prospects-and-lists",
+      "description": "Look up the email and phone of prospects by their LinkedIn URL, in the background.",
+      "group": "Tools",
       "scope": "prospects:discover"
     },
     {
       "name": "reclassify_prospects",
-      "description": "Re-scores prospects against all segments (all or only missing ones, missing)",
-      "group": "prospects-and-lists",
+      "description": "Score prospects against every segment again, in the background (e.g.",
+      "group": "Tools",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "create_prospect_list",
+      "description": "Create an empty prospect list.",
+      "group": "Tools",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "update_prospect_list",
+      "description": "Rename a prospect list or change its segment.",
+      "group": "Tools",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "remove_prospects_from_list",
+      "description": "Take prospects out of a list; they stay in the workspace.",
+      "group": "Tools",
+      "scope": "prospects:write"
+    },
+    {
+      "name": "delete_prospect_list",
+      "description": "Delete a list; its people stay in the workspace.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "list_segments",
-      "description": "Segments (ideal customer profiles) and their criteria",
-      "group": "segments-and-discovery",
+      "description": "List the segments (ideal customer profiles) prospects are scored against.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "get_segment",
-      "description": "Segments (ideal customer profiles) and their criteria",
-      "group": "segments-and-discovery",
+      "description": "Get one segment with all its criteria.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "draft_segment_from_website",
-      "description": "Reads a website and proposes a segment, without saving it",
-      "group": "segments-and-discovery",
+      "description": "Read a company website and propose a segment (who to sell to).",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "create_segment",
-      "description": "Creates, edits, or deletes a segment",
-      "group": "segments-and-discovery",
+      "description": "Create a segment (ideal customer profile).",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "update_segment",
-      "description": "Creates, edits, or deletes a segment",
-      "group": "segments-and-discovery",
+      "description": "Edit a segment's name or criteria (only the fields sent).",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "delete_segment",
-      "description": "Creates, edits, or deletes a segment",
-      "group": "segments-and-discovery",
+      "description": "Delete a segment; prospects stay and campaigns stop reading it.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "get_discovery_pricing",
-      "description": "Credits per person found",
-      "group": "segments-and-discovery",
+      "description": "Credits per person a discovery run charges: LinkedIn profile, plus email and phone when required.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "start_discovery",
-      "description": "Searches for people for a segment and prepares a preview (no charge)",
-      "group": "segments-and-discovery",
+      "description": "Search new people for a segment into a list.",
+      "group": "Tools",
       "scope": "prospects:discover"
     },
     {
       "name": "get_discovery_run",
-      "description": "Preview, cost, and progress of a search",
-      "group": "segments-and-discovery",
+      "description": "A discovery run: its preview sample, the credits it would reserve and whether the wallet covers them, or its progress once approved.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "list_discovery_runs",
-      "description": "Preview, cost, and progress of a search",
-      "group": "segments-and-discovery",
+      "description": "Recent discovery runs, newest first.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "approve_discovery_run",
-      "description": "Approves the search: reserves credits and imports to the list",
-      "group": "segments-and-discovery",
+      "description": "Approve a run in 'preview_ready': reserves its estimatedCredits and imports the people in the background.",
+      "group": "Tools",
       "scope": "prospects:discover"
     },
     {
       "name": "discard_discovery_run",
-      "description": "Discards the preview",
-      "group": "segments-and-discovery",
+      "description": "Drop a discovery preview.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "list_do_not_contact",
-      "description": "Do-not-contact list",
-      "group": "do-not-contact",
+      "description": "List the do-not-contact list: emails, domains, LinkedIn profiles and LinkedIn companies (everyone working there, read from LinkedIn daily) no campaign may reach.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "add_to_do_not_contact",
-      "description": "Adds emails, domains, or LinkedIn profiles",
-      "group": "do-not-contact",
+      "description": "Add emails, domains, LinkedIn profile URLs or LinkedIn company URLs (linkedin.com/company/…: excludes everyone working there) to the do-not-contact list.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "remove_from_do_not_contact",
-      "description": "Removes an entry from the list",
-      "group": "do-not-contact",
+      "description": "Take an entry off the do-not-contact list (its id from list_do_not_contact).",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "list_linkedin_watched_profiles",
-      "description": "Watched profiles (teammates, competitors, influencers) and how many people interact",
-      "group": "linkedin",
+      "description": "The LinkedIn profiles Mitto watches (teammates, competitors, influencers): whose reactions and comments it captures, whether it reveals their contact data, and how many people engaged.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "watch_linkedin_profile",
-      "description": "Starts watching a profile or company page; with enrich it searches for email and phone for each person (spends credits)",
-      "group": "linkedin",
+      "description": "Start watching a LinkedIn profile or company page: everyone who reacts to or comments on its posts becomes a prospect.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "stop_watching_linkedin_profile",
-      "description": "Stops watching it (people remain as prospects)",
-      "group": "linkedin",
+      "description": "Stop watching a LinkedIn profile.",
+      "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "list_linkedin_engagements",
-      "description": "Latest reactions and comments, with who each person is",
-      "group": "linkedin",
+      "description": "The latest people who reacted to or commented on the watched profiles' posts, newest first, with who they are.",
+      "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "list_campaigns",
-      "description": "Campaigns with status, channels, sequence, and results",
-      "group": "campaigns-and-inbox",
+      "description": "List the campaigns with their status, channels and results.",
+      "group": "Tools",
       "scope": "campaigns:read"
     },
     {
       "name": "get_campaign",
-      "description": "Campaigns with status, channels, sequence, and results",
-      "group": "campaigns-and-inbox",
+      "description": "Get one campaign: sequence, segments, channels and results.",
+      "group": "Tools",
       "scope": "campaigns:read"
     },
     {
       "name": "get_campaign_activity",
-      "description": "Latest emails, replies, calls, meetings, and bounces",
-      "group": "campaigns-and-inbox",
+      "description": "A campaign's latest activity: emails sent, replies, calls, meetings and bounces, newest first.",
+      "group": "Tools",
       "scope": "campaigns:read"
-    },
-    {
-      "name": "get_campaign_pulse",
-      "description": "If the agent is actually working: what's next, what's delayed, who is waiting for a person",
-      "group": "campaigns-and-inbox",
-      "scope": "campaigns:read"
-    },
-    {
-      "name": "preview_campaign",
-      "description": "What it would do with up to 4 people (plan and personalized emails), without contacting anyone",
-      "group": "campaigns-and-inbox",
-      "scope": "campaigns:read"
-    },
-    {
-      "name": "create_campaign",
-      "description": "Creates (as draft) or edits a campaign: audience, Autopilot or sequence, channels, voice, domain, agent",
-      "group": "campaigns-and-inbox",
-      "scope": "campaigns:write"
-    },
-    {
-      "name": "update_campaign",
-      "description": "Creates (as draft) or edits a campaign: audience, Autopilot or sequence, channels, voice, domain, agent",
-      "group": "campaigns-and-inbox",
-      "scope": "campaigns:write"
-    },
-    {
-      "name": "duplicate_campaign",
-      "description": "Copies or deletes a campaign",
-      "group": "campaigns-and-inbox",
-      "scope": "campaigns:write"
-    },
-    {
-      "name": "delete_campaign",
-      "description": "Copies or deletes a campaign",
-      "group": "campaigns-and-inbox",
-      "scope": "campaigns:write"
     },
     {
       "name": "activate_campaign",
-      "description": "Activates (same checks as the application) or pauses",
-      "group": "campaigns-and-inbox",
-      "scope": "campaigns:write"
-    },
-    {
-      "name": "pause_campaign",
-      "description": "Activates (same checks as the application) or pauses",
-      "group": "campaigns-and-inbox",
+      "description": "Activate a campaign.",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "relaunch_campaign_sequences",
-      "description": "Restarts the current sequence for some prospects, from now on (e.g., after fixing a voice agent).",
-      "group": "campaigns-and-inbox",
+      "description": "Start a campaign's current sequence over for some of its prospects, from now (e.g.",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "run_enrollment_next_step",
-      "description": "Executes the next pending step for a prospect immediately (the enrollmentId comes from get_campaign_pulse); the campaign must be active",
-      "group": "campaigns-and-inbox",
+      "description": "Run one prospect's next pending step now instead of at its time.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "pause_campaign",
+      "description": "Pause a campaign; its pending steps wait until it is activated again.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "create_campaign",
+      "description": "Create a campaign as a draft (nobody is contacted until activate_campaign).",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "update_campaign",
+      "description": "Edit a campaign (only the fields sent).",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "preview_campaign",
+      "description": "What a saved campaign would do with a few people (up to 4): the plan and the personalised emails.",
+      "group": "Tools",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "get_campaign_pulse",
+      "description": "Whether a campaign is really working: health (live, stalled, idle), alerts, what is next and when, and who is overdue or waiting for a person.",
+      "group": "Tools",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "duplicate_campaign",
+      "description": "Copy a campaign as a new draft, with the same audience, sequence and settings.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "delete_campaign",
+      "description": "Delete a campaign; it stops contacting anyone.",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "list_inbox",
-      "description": "Replies and finished calls, from newest to oldest",
-      "group": "campaigns-and-inbox",
+      "description": "The inbox: replies and finished calls from campaigns, newest first.",
+      "group": "Tools",
       "scope": "campaigns:read"
     },
     {
       "name": "reply_in_inbox",
-      "description": "Replies to a prospect in the same email thread",
-      "group": "campaigns-and-inbox",
+      "description": "Answer a prospect's email in the same thread, from the campaign's sending domain.",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "list_brand_voices",
-      "description": "Brand voices",
-      "group": "campaigns-and-inbox",
+      "description": "The brand voices campaign emails are written in (tone, style, phrases to use or avoid).",
+      "group": "Tools",
       "scope": "campaigns:read"
     },
     {
       "name": "get_brand_voice",
-      "description": "Brand voices",
-      "group": "campaigns-and-inbox",
+      "description": "Get one brand voice with all its settings.",
+      "group": "Tools",
       "scope": "campaigns:read"
     },
     {
       "name": "create_brand_voice",
-      "description": "Creates, edits, or deletes a brand voice",
-      "group": "campaigns-and-inbox",
+      "description": "Create a brand voice.",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "update_brand_voice",
-      "description": "Creates, edits, or deletes a brand voice",
-      "group": "campaigns-and-inbox",
+      "description": "Edit a brand voice (only the fields sent).",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "delete_brand_voice",
-      "description": "Creates, edits, or deletes a brand voice",
-      "group": "campaigns-and-inbox",
+      "description": "Delete a brand voice.",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "list_sending_domains",
-      "description": "Sending domains with their DNS, verification, and warming",
-      "group": "campaigns-and-inbox",
+      "description": "The domains campaign emails go out from, with their DNS records, verification and warm-up (emails allowed per day).",
+      "group": "Tools",
       "scope": "campaigns:read"
     },
     {
       "name": "get_sending_domain",
-      "description": "Sending domains with their DNS, verification, and warming",
-      "group": "campaigns-and-inbox",
+      "description": "Get one sending domain with its DNS records, verification and warm-up.",
+      "group": "Tools",
       "scope": "campaigns:read"
     },
     {
       "name": "add_sending_domain",
-      "description": "Adds a domain (returns DNS), verifies it, or removes it",
-      "group": "campaigns-and-inbox",
+      "description": "Add a sending domain (a subdomain like mail.acme.com is best).",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "verify_sending_domain",
-      "description": "Adds a domain (returns DNS), verifies it, or removes it",
-      "group": "campaigns-and-inbox",
+      "description": "Check a sending domain's DNS records again.",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
       "name": "remove_sending_domain",
-      "description": "Adds a domain (returns DNS), verifies it, or removes it",
-      "group": "campaigns-and-inbox",
+      "description": "Remove a sending domain.",
+      "group": "Tools",
       "scope": "campaigns:write"
     },
     {
+      "name": "list_phone_numbers",
+      "description": "The numbers voice agents call from, and which agent uses each.",
+      "group": "Tools",
+      "scope": "voice-agents:read"
+    },
+    {
       "name": "list_voice_agents",
-      "description": "Agents, with their prompt, first message, and tools",
-      "group": "voice-agents",
+      "description": "List the voice agents with their status, phone number and call results.",
+      "group": "Tools",
       "scope": "voice-agents:read"
     },
     {
       "name": "get_voice_agent",
-      "description": "Agents, with their prompt, first message, and tools",
-      "group": "voice-agents",
+      "description": "Get one voice agent with the markdown prompt it calls with, its first message and its tools.",
+      "group": "Tools",
       "scope": "voice-agents:read"
     },
     {
       "name": "list_voice_agent_calls",
-      "description": "Calls from an agent; transcript only if requested (includeTranscript)",
-      "group": "voice-agents",
-      "scope": "voice-agents:read"
-    },
-    {
-      "name": "list_phone_numbers",
-      "description": "Numbers from which agents call",
-      "group": "voice-agents",
+      "description": "A voice agent's finished calls, newest first: who, result and summary.",
+      "group": "Tools",
       "scope": "voice-agents:read"
     },
     {
       "name": "update_voice_agent",
-      "description": "Edits prompt, first message, number, schedule, or status (syncs with ElevenLabs)",
-      "group": "voice-agents",
+      "description": "Edit a voice agent (only the fields sent): its markdown prompt, first message, number, calling hours or status.",
+      "group": "Tools",
       "scope": "voice-agents:write"
     },
     {
       "name": "start_voice_agent_test_call",
-      "description": "The agent calls a number now, as a test",
-      "group": "voice-agents",
+      "description": "The voice agent calls this number now with its saved version, at any hour.",
+      "group": "Tools",
       "scope": "voice-agents:write"
+    },
+    {
+      "name": "list_linkedin_accounts",
+      "description": "LinkedIn accounts connected to the workspace, and how many invitations, messages and posts each sent today.",
+      "group": "Tools",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "get_linkedin_connect_link",
+      "description": "A short-lived link the user opens in the browser to connect their LinkedIn account.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "send_linkedin_connection",
+      "description": "Send a LinkedIn invitation from a connected account.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "send_linkedin_message",
+      "description": "Send a LinkedIn message from a connected account.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "list_linkedin_chats",
+      "description": "Recent LinkedIn chats of a connected account.",
+      "group": "Tools",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "reply_linkedin_chat",
+      "description": "Reply in a LinkedIn chat.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "publish_linkedin_post",
+      "description": "Publish a post on the connected LinkedIn profile.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "create_voice_agent",
+      "description": "Create a voice agent (paused until it has a number).",
+      "group": "Tools",
+      "scope": "voice-agents:write"
+    },
+    {
+      "name": "duplicate_voice_agent",
+      "description": "Copy a voice agent as a paused clone without a phone number.",
+      "group": "Tools",
+      "scope": "voice-agents:write"
+    },
+    {
+      "name": "delete_voice_agent",
+      "description": "Delete a voice agent.",
+      "group": "Tools",
+      "scope": "voice-agents:write"
+    },
+    {
+      "name": "take_over_voice_agent",
+      "description": "Take over an agent that is edited only in ElevenLabs, so Mitto can change it again.",
+      "group": "Tools",
+      "scope": "voice-agents:write"
+    },
+    {
+      "name": "get_workspace_settings",
+      "description": "Workspace sending settings: sender name, local part of the from-address, daily email cap and footer.",
+      "group": "Tools",
+      "scope": "campaigns:read"
+    },
+    {
+      "name": "update_workspace_settings",
+      "description": "Change workspace sending settings (only the fields sent).",
+      "group": "Tools",
+      "scope": "campaigns:write"
     }
   ]
 }

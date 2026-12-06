@@ -28,7 +28,7 @@
     },
     {
       "name": "get_interaction_utterances",
-      "description": "Transcript utterances of an interaction",
+      "description": "Transcription utterances of an interaction",
       "group": "interactions",
       "scope": "interactions:read",
       "notes": "Requires the interactions:read scope."
@@ -41,7 +41,7 @@
     },
     {
       "name": "search_meetings_semantic",
-      "description": "Same pipeline as the platform agent: embeddings in summary and transcript, composite subqueries, mandatory FGA.",
+      "description": "Same pipeline as the platform agent: embeddings in summary and transcript, compound subqueries, mandatory FGA.",
       "group": "meetings",
       "scope": "meetings:read"
     },

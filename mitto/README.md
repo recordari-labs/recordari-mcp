@@ -72,103 +72,91 @@ Long lists are truncated to 25 items by default (up to 100 with `limit`) to avoi
 
 <!-- tools:mitto:start -->
 
-**Prospects and lists**
+**Tools**
 
 | Tool | Scope | Description |
 | --- | --- | --- |
-| `list_prospects` | `prospects:read` | Lists prospects; filter by list or search by name, company, or email |
-| `get_prospect` | `prospects:read` | One prospect: data, fit with each segment, lists, campaigns, and custom fields |
-| `get_prospect_history` | `prospects:read` | The agent's plan for that person, what it needs from a teammate, and everything that has happened |
-| `list_pending_actions` | `prospects:read` | What the agent expects from your team across all campaigns (reviews and tasks), with suggestions |
-| `list_prospect_lists` | `prospects:read` | Lists with their number of people |
-| `get_prospect_list` | `prospects:read` | Lists with their number of people |
-| `create_prospect` | `prospects:write` | Adds a person |
-| `update_prospect` | `prospects:write` | Changes their data |
-| `delete_prospects` | `prospects:write` | Deletes prospects from the workspace |
-| `import_prospects` | `prospects:write` | Imports up to 5,000 people to an existing or new list |
-| `set_prospect_control` | `prospects:write` | Takes control of a prospect (human) or returns it to the campaigns (agent) |
-| `create_prospect_list` | `prospects:write` | Creates, renames, or deletes a list (people remain) |
-| `update_prospect_list` | `prospects:write` | Creates, renames, or deletes a list (people remain) |
-| `delete_prospect_list` | `prospects:write` | Creates, renames, or deletes a list (people remain) |
-| `add_prospects_to_list` | `prospects:write` | Adds or removes prospects from a list |
-| `remove_prospects_from_list` | `prospects:write` | Adds or removes prospects from a list |
-| `find_contact_data` | `prospects:discover` | Finds email and phone for prospects via their LinkedIn (spends credits) |
-| `reclassify_prospects` | `prospects:write` | Re-scores prospects against all segments (all or only missing ones, missing) |
-
-**Segments and discovery**
-
-| Tool | Scope | Description |
-| --- | --- | --- |
-| `list_segments` | `prospects:read` | Segments (ideal customer profiles) and their criteria |
-| `get_segment` | `prospects:read` | Segments (ideal customer profiles) and their criteria |
-| `draft_segment_from_website` | `prospects:write` | Reads a website and proposes a segment, without saving it |
-| `create_segment` | `prospects:write` | Creates, edits, or deletes a segment |
-| `update_segment` | `prospects:write` | Creates, edits, or deletes a segment |
-| `delete_segment` | `prospects:write` | Creates, edits, or deletes a segment |
-| `get_discovery_pricing` | `prospects:read` | Credits per person found |
-| `start_discovery` | `prospects:discover` | Searches for people for a segment and prepares a preview (no charge) |
-| `get_discovery_run` | `prospects:read` | Preview, cost, and progress of a search |
-| `list_discovery_runs` | `prospects:read` | Preview, cost, and progress of a search |
-| `approve_discovery_run` | `prospects:discover` | Approves the search: reserves credits and imports to the list |
-| `discard_discovery_run` | `prospects:write` | Discards the preview |
-
-**Do-not-contact list**
-
-| Tool | Scope | Description |
-| --- | --- | --- |
-| `list_do_not_contact` | `prospects:read` | Do-not-contact list |
-| `add_to_do_not_contact` | `prospects:write` | Adds emails, domains, or LinkedIn profiles |
-| `remove_from_do_not_contact` | `prospects:write` | Removes an entry from the list |
-
-**LinkedIn**
-
-| Tool | Scope | Description |
-| --- | --- | --- |
-| `list_linkedin_watched_profiles` | `prospects:read` | Watched profiles (teammates, competitors, influencers) and how many people interact |
-| `watch_linkedin_profile` | `prospects:write` | Starts watching a profile or company page; with enrich it searches for email and phone for each person (spends credits) |
-| `stop_watching_linkedin_profile` | `prospects:write` | Stops watching it (people remain as prospects) |
-| `list_linkedin_engagements` | `prospects:read` | Latest reactions and comments, with who each person is |
-
-**Campaigns and inbox**
-
-| Tool | Scope | Description |
-| --- | --- | --- |
-| `list_campaigns` | `campaigns:read` | Campaigns with status, channels, sequence, and results |
-| `get_campaign` | `campaigns:read` | Campaigns with status, channels, sequence, and results |
-| `get_campaign_activity` | `campaigns:read` | Latest emails, replies, calls, meetings, and bounces |
-| `get_campaign_pulse` | `campaigns:read` | If the agent is actually working: what's next, what's delayed, who is waiting for a person |
-| `preview_campaign` | `campaigns:read` | What it would do with up to 4 people (plan and personalized emails), without contacting anyone |
-| `create_campaign` | `campaigns:write` | Creates (as draft) or edits a campaign: audience, Autopilot or sequence, channels, voice, domain, agent |
-| `update_campaign` | `campaigns:write` | Creates (as draft) or edits a campaign: audience, Autopilot or sequence, channels, voice, domain, agent |
-| `duplicate_campaign` | `campaigns:write` | Copies or deletes a campaign |
-| `delete_campaign` | `campaigns:write` | Copies or deletes a campaign |
-| `activate_campaign` | `campaigns:write` | Activates (same checks as the application) or pauses |
-| `pause_campaign` | `campaigns:write` | Activates (same checks as the application) or pauses |
-| `relaunch_campaign_sequences` | `campaigns:write` | Restarts the current sequence for some prospects, from now on (e.g., after fixing a voice agent). |
-| `run_enrollment_next_step` | `campaigns:write` | Executes the next pending step for a prospect immediately (the enrollmentId comes from get_campaign_pulse); the campaign must be active |
-| `list_inbox` | `campaigns:read` | Replies and finished calls, from newest to oldest |
-| `reply_in_inbox` | `campaigns:write` | Replies to a prospect in the same email thread |
-| `list_brand_voices` | `campaigns:read` | Brand voices |
-| `get_brand_voice` | `campaigns:read` | Brand voices |
-| `create_brand_voice` | `campaigns:write` | Creates, edits, or deletes a brand voice |
-| `update_brand_voice` | `campaigns:write` | Creates, edits, or deletes a brand voice |
-| `delete_brand_voice` | `campaigns:write` | Creates, edits, or deletes a brand voice |
-| `list_sending_domains` | `campaigns:read` | Sending domains with their DNS, verification, and warming |
-| `get_sending_domain` | `campaigns:read` | Sending domains with their DNS, verification, and warming |
-| `add_sending_domain` | `campaigns:write` | Adds a domain (returns DNS), verifies it, or removes it |
-| `verify_sending_domain` | `campaigns:write` | Adds a domain (returns DNS), verifies it, or removes it |
-| `remove_sending_domain` | `campaigns:write` | Adds a domain (returns DNS), verifies it, or removes it |
-
-**Voice agents**
-
-| Tool | Scope | Description |
-| --- | --- | --- |
-| `list_voice_agents` | `voice-agents:read` | Agents, with their prompt, first message, and tools |
-| `get_voice_agent` | `voice-agents:read` | Agents, with their prompt, first message, and tools |
-| `list_voice_agent_calls` | `voice-agents:read` | Calls from an agent; transcript only if requested (includeTranscript) |
-| `list_phone_numbers` | `voice-agents:read` | Numbers from which agents call |
-| `update_voice_agent` | `voice-agents:write` | Edits prompt, first message, number, schedule, or status (syncs with ElevenLabs) |
-| `start_voice_agent_test_call` | `voice-agents:write` | The agent calls a number now, as a test |
+| `list_prospects` | `prospects:read` | List the workspace prospects (people), newest first. |
+| `get_prospect` | `prospects:read` | Get one prospect: contact data, fit with each segment, lists, campaigns and custom fields. |
+| `create_prospect` | `prospects:write` | Add one person to the workspace. |
+| `import_prospects` | `prospects:write` | Import up to 5,000 people into an existing list (listId) or a new one (listName). |
+| `set_prospect_control` | `prospects:write` | Take a prospect over ('human': campaigns stop acting on them) or hand them back ('agent'). |
+| `list_prospect_lists` | `prospects:read` | List the prospect lists with how many people each has, and how many with email or phone. |
+| `get_prospect_list` | `prospects:read` | Get one prospect list with its counts. |
+| `add_prospects_to_list` | `prospects:write` | Add existing prospects to a list. |
+| `get_prospect_history` | `prospects:read` | One prospect's story: the agent's plan for them, what it needs from a teammate, and everything that happened (emails and opens, replies, calls, decisions). |
+| `list_pending_actions` | `prospects:read` | What Mitto is waiting on a teammate for: reviews and tasks on prospects in campaigns (approve a reply, make a call, decide what to do), oldest first, with the prospect, the campaign and what Mitto suggests. |
+| `update_prospect` | `prospects:write` | Change a prospect's data (only the fields sent). |
+| `delete_prospects` | `prospects:write` | Delete prospects from the workspace, their lists and their campaigns. |
+| `find_contact_data` | `prospects:discover` | Look up the email and phone of prospects by their LinkedIn URL, in the background. |
+| `reclassify_prospects` | `prospects:write` | Score prospects against every segment again, in the background (e.g. |
+| `create_prospect_list` | `prospects:write` | Create an empty prospect list. |
+| `update_prospect_list` | `prospects:write` | Rename a prospect list or change its segment. |
+| `remove_prospects_from_list` | `prospects:write` | Take prospects out of a list; they stay in the workspace. |
+| `delete_prospect_list` | `prospects:write` | Delete a list; its people stay in the workspace. |
+| `list_segments` | `prospects:read` | List the segments (ideal customer profiles) prospects are scored against. |
+| `get_segment` | `prospects:read` | Get one segment with all its criteria. |
+| `draft_segment_from_website` | `prospects:write` | Read a company website and propose a segment (who to sell to). |
+| `create_segment` | `prospects:write` | Create a segment (ideal customer profile). |
+| `update_segment` | `prospects:write` | Edit a segment's name or criteria (only the fields sent). |
+| `delete_segment` | `prospects:write` | Delete a segment; prospects stay and campaigns stop reading it. |
+| `get_discovery_pricing` | `prospects:read` | Credits per person a discovery run charges: LinkedIn profile, plus email and phone when required. |
+| `start_discovery` | `prospects:discover` | Search new people for a segment into a list. |
+| `get_discovery_run` | `prospects:read` | A discovery run: its preview sample, the credits it would reserve and whether the wallet covers them, or its progress once approved. |
+| `list_discovery_runs` | `prospects:read` | Recent discovery runs, newest first. |
+| `approve_discovery_run` | `prospects:discover` | Approve a run in 'preview_ready': reserves its estimatedCredits and imports the people in the background. |
+| `discard_discovery_run` | `prospects:write` | Drop a discovery preview. |
+| `list_do_not_contact` | `prospects:read` | List the do-not-contact list: emails, domains, LinkedIn profiles and LinkedIn companies (everyone working there, read from LinkedIn daily) no campaign may reach. |
+| `add_to_do_not_contact` | `prospects:write` | Add emails, domains, LinkedIn profile URLs or LinkedIn company URLs (linkedin.com/company/…: excludes everyone working there) to the do-not-contact list. |
+| `remove_from_do_not_contact` | `prospects:write` | Take an entry off the do-not-contact list (its id from list_do_not_contact). |
+| `list_linkedin_watched_profiles` | `prospects:read` | The LinkedIn profiles Mitto watches (teammates, competitors, influencers): whose reactions and comments it captures, whether it reveals their contact data, and how many people engaged. |
+| `watch_linkedin_profile` | `prospects:write` | Start watching a LinkedIn profile or company page: everyone who reacts to or comments on its posts becomes a prospect. |
+| `stop_watching_linkedin_profile` | `prospects:write` | Stop watching a LinkedIn profile. |
+| `list_linkedin_engagements` | `prospects:read` | The latest people who reacted to or commented on the watched profiles' posts, newest first, with who they are. |
+| `list_campaigns` | `campaigns:read` | List the campaigns with their status, channels and results. |
+| `get_campaign` | `campaigns:read` | Get one campaign: sequence, segments, channels and results. |
+| `get_campaign_activity` | `campaigns:read` | A campaign's latest activity: emails sent, replies, calls, meetings and bounces, newest first. |
+| `activate_campaign` | `campaigns:write` | Activate a campaign. |
+| `relaunch_campaign_sequences` | `campaigns:write` | Start a campaign's current sequence over for some of its prospects, from now (e.g. |
+| `run_enrollment_next_step` | `campaigns:write` | Run one prospect's next pending step now instead of at its time. |
+| `pause_campaign` | `campaigns:write` | Pause a campaign; its pending steps wait until it is activated again. |
+| `create_campaign` | `campaigns:write` | Create a campaign as a draft (nobody is contacted until activate_campaign). |
+| `update_campaign` | `campaigns:write` | Edit a campaign (only the fields sent). |
+| `preview_campaign` | `campaigns:read` | What a saved campaign would do with a few people (up to 4): the plan and the personalised emails. |
+| `get_campaign_pulse` | `campaigns:read` | Whether a campaign is really working: health (live, stalled, idle), alerts, what is next and when, and who is overdue or waiting for a person. |
+| `duplicate_campaign` | `campaigns:write` | Copy a campaign as a new draft, with the same audience, sequence and settings. |
+| `delete_campaign` | `campaigns:write` | Delete a campaign; it stops contacting anyone. |
+| `list_inbox` | `campaigns:read` | The inbox: replies and finished calls from campaigns, newest first. |
+| `reply_in_inbox` | `campaigns:write` | Answer a prospect's email in the same thread, from the campaign's sending domain. |
+| `list_brand_voices` | `campaigns:read` | The brand voices campaign emails are written in (tone, style, phrases to use or avoid). |
+| `get_brand_voice` | `campaigns:read` | Get one brand voice with all its settings. |
+| `create_brand_voice` | `campaigns:write` | Create a brand voice. |
+| `update_brand_voice` | `campaigns:write` | Edit a brand voice (only the fields sent). |
+| `delete_brand_voice` | `campaigns:write` | Delete a brand voice. |
+| `list_sending_domains` | `campaigns:read` | The domains campaign emails go out from, with their DNS records, verification and warm-up (emails allowed per day). |
+| `get_sending_domain` | `campaigns:read` | Get one sending domain with its DNS records, verification and warm-up. |
+| `add_sending_domain` | `campaigns:write` | Add a sending domain (a subdomain like mail.acme.com is best). |
+| `verify_sending_domain` | `campaigns:write` | Check a sending domain's DNS records again. |
+| `remove_sending_domain` | `campaigns:write` | Remove a sending domain. |
+| `list_phone_numbers` | `voice-agents:read` | The numbers voice agents call from, and which agent uses each. |
+| `list_voice_agents` | `voice-agents:read` | List the voice agents with their status, phone number and call results. |
+| `get_voice_agent` | `voice-agents:read` | Get one voice agent with the markdown prompt it calls with, its first message and its tools. |
+| `list_voice_agent_calls` | `voice-agents:read` | A voice agent's finished calls, newest first: who, result and summary. |
+| `update_voice_agent` | `voice-agents:write` | Edit a voice agent (only the fields sent): its markdown prompt, first message, number, calling hours or status. |
+| `start_voice_agent_test_call` | `voice-agents:write` | The voice agent calls this number now with its saved version, at any hour. |
+| `list_linkedin_accounts` | `campaigns:read` | LinkedIn accounts connected to the workspace, and how many invitations, messages and posts each sent today. |
+| `get_linkedin_connect_link` | `campaigns:write` | A short-lived link the user opens in the browser to connect their LinkedIn account. |
+| `send_linkedin_connection` | `campaigns:write` | Send a LinkedIn invitation from a connected account. |
+| `send_linkedin_message` | `campaigns:write` | Send a LinkedIn message from a connected account. |
+| `list_linkedin_chats` | `campaigns:read` | Recent LinkedIn chats of a connected account. |
+| `reply_linkedin_chat` | `campaigns:write` | Reply in a LinkedIn chat. |
+| `publish_linkedin_post` | `campaigns:write` | Publish a post on the connected LinkedIn profile. |
+| `create_voice_agent` | `voice-agents:write` | Create a voice agent (paused until it has a number). |
+| `duplicate_voice_agent` | `voice-agents:write` | Copy a voice agent as a paused clone without a phone number. |
+| `delete_voice_agent` | `voice-agents:write` | Delete a voice agent. |
+| `take_over_voice_agent` | `voice-agents:write` | Take over an agent that is edited only in ElevenLabs, so Mitto can change it again. |
+| `get_workspace_settings` | `campaigns:read` | Workspace sending settings: sender name, local part of the from-address, daily email cap and footer. |
+| `update_workspace_settings` | `campaigns:write` | Change workspace sending settings (only the fields sent). |
 
 <!-- tools:mitto:end -->
 

@@ -97,14 +97,14 @@ Any client that supports remote MCP over Streamable HTTP can use the same URL. P
 | `get_interaction` | Gets an interaction by ID Requires `interactions:read`. |
 | `list_interactions` | Lists interactions Requires `interactions:read`. |
 | `get_interaction_extractions` | Structured extractions from an interaction Requires `interactions:read`. |
-| `get_interaction_utterances` | Transcript utterances of an interaction Requires `interactions:read`. |
+| `get_interaction_utterances` | Transcription utterances of an interaction Requires `interactions:read`. |
 
 **Meetings**
 
 | Tool | Description |
 | --- | --- |
 | `search_meetings` | Searches video calls and in-person meetings by text in titles and/or transcripts (Full Text Search). |
-| `search_meetings_semantic` | Same pipeline as the platform agent: embeddings in summary and transcript, composite subqueries, mandatory FGA. |
+| `search_meetings_semantic` | Same pipeline as the platform agent: embeddings in summary and transcript, compound subqueries, mandatory FGA. |
 | `search_memory_statements` | Semantic search on CRM statements (person_fact) with evidenceQuote. |
 | `list_meetings` | Lists video calls and in-person meetings with structured filters (excludes phone calls). |
 | `get_meeting_transcript` | Gets the detailed transcript with speaker attribution (meeting or call). |
