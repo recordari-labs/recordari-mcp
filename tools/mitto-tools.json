@@ -187,19 +187,19 @@
     },
     {
       "name": "list_do_not_contact",
-      "description": "List the do-not-contact list: emails, domains, LinkedIn profiles and LinkedIn companies (everyone working there, read from LinkedIn daily) no campaign may reach.",
+      "description": "List the workspace exclusion list: emails, domains, LinkedIn profiles and LinkedIn companies (everyone working there, read from LinkedIn daily).",
       "group": "Tools",
       "scope": "prospects:read"
     },
     {
       "name": "add_to_do_not_contact",
-      "description": "Add emails, domains, LinkedIn profile URLs or LinkedIn company URLs (linkedin.com/company/…: excludes everyone working there) to the do-not-contact list.",
+      "description": "Add emails, domains, LinkedIn profile URLs or LinkedIn company URLs (linkedin.com/company/…: excludes everyone working there) to the exclusion list.",
       "group": "Tools",
       "scope": "prospects:write"
     },
     {
       "name": "remove_from_do_not_contact",
-      "description": "Take an entry off the do-not-contact list (its id from list_do_not_contact).",
+      "description": "Remove an entry from the exclusion list (its id from list_do_not_contact).",
       "group": "Tools",
       "scope": "prospects:write"
     },

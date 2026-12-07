@@ -106,9 +106,9 @@ Long lists are truncated to 25 items by default (up to 100 with `limit`) to avoi
 | `list_discovery_runs` | `prospects:read` | Recent discovery runs, newest first. |
 | `approve_discovery_run` | `prospects:discover` | Approve a run in 'preview_ready': reserves its estimatedCredits and imports the people in the background. |
 | `discard_discovery_run` | `prospects:write` | Drop a discovery preview. |
-| `list_do_not_contact` | `prospects:read` | List the do-not-contact list: emails, domains, LinkedIn profiles and LinkedIn companies (everyone working there, read from LinkedIn daily) no campaign may reach. |
-| `add_to_do_not_contact` | `prospects:write` | Add emails, domains, LinkedIn profile URLs or LinkedIn company URLs (linkedin.com/company/…: excludes everyone working there) to the do-not-contact list. |
-| `remove_from_do_not_contact` | `prospects:write` | Take an entry off the do-not-contact list (its id from list_do_not_contact). |
+| `list_do_not_contact` | `prospects:read` | List the workspace exclusion list: emails, domains, LinkedIn profiles and LinkedIn companies (everyone working there, read from LinkedIn daily). |
+| `add_to_do_not_contact` | `prospects:write` | Add emails, domains, LinkedIn profile URLs or LinkedIn company URLs (linkedin.com/company/…: excludes everyone working there) to the exclusion list. |
+| `remove_from_do_not_contact` | `prospects:write` | Remove an entry from the exclusion list (its id from list_do_not_contact). |
 | `list_linkedin_watched_profiles` | `prospects:read` | The LinkedIn profiles Mitto watches (teammates, competitors, influencers): whose reactions and comments it captures, whether it reveals their contact data, and how many people engaged. |
 | `watch_linkedin_profile` | `prospects:write` | Start watching a LinkedIn profile or company page: everyone who reacts to or comments on its posts becomes a prospect. |
 | `stop_watching_linkedin_profile` | `prospects:write` | Stop watching a LinkedIn profile. |
