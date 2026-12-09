@@ -1,0 +1,20 @@
+{
+  "name": "recordari-mitto",
+  "displayName": "Mitto by Recordari",
+  "version": "1.0.0",
+  "description": "Find prospects, build segments and lists, and run email, voice and LinkedIn outreach campaigns with Mitto by Recordari, through Mitto's hosted MCP server. Nothing is sent until you approve it.",
+  "author": {
+    "name": "Recordari",
+    "email": "hello@recordari.ai",
+    "url": "https://recordari.ai"
+  },
+  "homepage": "https://docs.recordari.ai/en/mitto/guia-api/mcp",
+  "repository": "https://github.com/recordari-labs/recordari-mcp",
+  "license": "CC-BY-4.0",
+  "keywords": ["prospecting", "outbound", "campaigns", "sales", "voice agents", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.recordari.ai/en/mitto/guia-api/mcp",
+  "supportUrl": "https://recordari.ai/en/contact",
+  "privacyPolicyUrl": "https://docs.recordari.ai/cumplimiento-y-legal/privacidad",
+  "termsOfServiceUrl": "https://docs.recordari.ai/cumplimiento-y-legal/terminos-condiciones"
+}

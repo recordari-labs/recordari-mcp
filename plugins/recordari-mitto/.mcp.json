@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mitto": {
+      "type": "http",
+      "url": "https://api.recordari.ai/api/v1/mitto/mcp"
+    }
+  }
+}

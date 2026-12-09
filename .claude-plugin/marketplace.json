@@ -1,0 +1,21 @@
+{
+  "name": "recordari",
+  "description": "Recordari plugins for Claude: Audeo (conversation capture and transcription) and Mitto (outbound prospecting and campaigns), each backed by Recordari's hosted MCP server.",
+  "owner": {
+    "name": "Recordari",
+    "email": "hello@recordari.ai",
+    "url": "https://recordari.ai"
+  },
+  "plugins": [
+    {
+      "name": "recordari-audeo",
+      "source": "./plugins/recordari-audeo",
+      "description": "Search and summarise your calls, meetings and messages from Audeo by Recordari."
+    },
+    {
+      "name": "recordari-mitto",
+      "source": "./plugins/recordari-mitto",
+      "description": "Find prospects and run AI email, call and LinkedIn outreach with Mitto by Recordari."
+    }
+  ]
+}
