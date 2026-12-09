@@ -1,7 +1,7 @@
 {
   "name": "recordari-audeo",
   "displayName": "Audeo by Recordari",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search, read and summarise your calls, meetings and messages captured by Audeo by Recordari: transcripts, summaries, action items and structured data, through Audeo's hosted MCP server.",
   "author": {
     "name": "Recordari",
@@ -11,8 +11,15 @@
   "homepage": "https://docs.recordari.ai/en/guia-api/mcp-server",
   "repository": "https://github.com/recordari-labs/recordari-mcp",
   "license": "CC-BY-4.0",
-  "keywords": ["meetings", "calls", "transcription", "conversation intelligence", "sales", "mcp"],
-  "icon": "./assets/icon.png",
+  "keywords": [
+    "meetings",
+    "calls",
+    "transcription",
+    "conversation intelligence",
+    "sales",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.recordari.ai/en/guia-api/mcp-server",
   "supportUrl": "https://recordari.ai/en/contact",
   "privacyPolicyUrl": "https://docs.recordari.ai/cumplimiento-y-legal/privacidad",

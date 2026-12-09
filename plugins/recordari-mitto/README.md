@@ -1,6 +1,6 @@
 # Mitto by Recordari for Claude
 
-![Mitto icon](assets/icon.png)
+![Mitto icon](.claude-plugin/icon.png)
 
 [Mitto by Recordari](https://recordari.ai/en/mitto) finds people who match your ideal customer, writes to them and calls them with AI agents, while you set the rules. This plugin lets Claude build segments and prospect lists, run discovery, create and monitor email, voice and LinkedIn campaigns, and work through the replies in the inbox.
 

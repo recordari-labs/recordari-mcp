@@ -1,6 +1,6 @@
 # Audeo by Recordari for Claude
 
-![Audeo icon](assets/icon.png)
+![Audeo icon](.claude-plugin/icon.png)
 
 [Audeo by Recordari](https://recordari.ai/en/audeo) captures every call, meeting and message once, transcribes it, and turns it into one record. This plugin lets Claude search those conversations, read summaries, transcripts and action items, and answer questions with each fact linked to the conversation it came from.
 
