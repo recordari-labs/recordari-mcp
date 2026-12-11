@@ -15,6 +15,10 @@ All 18 Audeo tools only read data. The plugin doesn't create, change or delete a
 
 The plugin contains no code. Claude talks only to Audeo's MCP server at `api.recordari.ai`, over HTTPS, to run the tools you ask for. Conversation data is processed under [Recordari's privacy policy](https://docs.recordari.ai/cumplimiento-y-legal/privacidad).
 
+## Recording and consent
+
+Audeo only works with conversations that your organization chose to record or upload, and this plugin never starts, joins or records a call. Under section 3.6 of [Recordari's terms of service](https://docs.recordari.ai/cumplimiento-y-legal/terminos-condiciones), organizations using Audeo must inform every participant that a conversation is recorded and obtain their consent, or rely on another valid legal basis, before recording. Participants can exercise their data protection rights, including deletion, as described in [Recordari's privacy policy](https://docs.recordari.ai/cumplimiento-y-legal/privacidad).
+
 ## Install
 
 On claude.ai or in Cowork, add the marketplace from **Add > Add marketplace** on your plugins page with `recordari-labs/recordari-mcp`, then add **Audeo by Recordari** and connect its connector under **Connectors**.

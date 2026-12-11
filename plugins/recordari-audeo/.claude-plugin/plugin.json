@@ -1,7 +1,7 @@
 {
   "name": "recordari-audeo",
   "displayName": "Audeo by Recordari",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Search, read and summarise your calls, meetings and messages captured by Audeo by Recordari: transcripts, summaries, action items and structured data, through Audeo's hosted MCP server.",
   "author": {
     "name": "Recordari",
