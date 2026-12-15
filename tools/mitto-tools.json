@@ -481,7 +481,7 @@
     },
     {
       "name": "get_workspace_settings",
-      "description": "Workspace sending settings: sender name, local part of the from-address, daily email cap and footer.",
+      "description": "Workspace sending settings: sender name, local part of the from-address, daily email cap, default sign-off and legal footer.",
       "group": "Tools",
       "scope": "campaigns:read"
     },

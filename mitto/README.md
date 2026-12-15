@@ -155,7 +155,7 @@ Long lists are truncated to 25 items by default (up to 100 with `limit`) to avoi
 | `duplicate_voice_agent` | `voice-agents:write` | Copy a voice agent as a paused clone without a phone number. |
 | `delete_voice_agent` | `voice-agents:write` | Delete a voice agent. |
 | `take_over_voice_agent` | `voice-agents:write` | Take over an agent that is edited only in ElevenLabs, so Mitto can change it again. |
-| `get_workspace_settings` | `campaigns:read` | Workspace sending settings: sender name, local part of the from-address, daily email cap and footer. |
+| `get_workspace_settings` | `campaigns:read` | Workspace sending settings: sender name, local part of the from-address, daily email cap, default sign-off and legal footer. |
 | `update_workspace_settings` | `campaigns:write` | Change workspace sending settings (only the fields sent). |
 
 <!-- tools:mitto:end -->
