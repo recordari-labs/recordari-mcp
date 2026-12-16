@@ -3,7 +3,7 @@
   "endpoint": "https://api.recordari.ai/api/v1/mitto/mcp",
   "source": "https://docs.recordari.ai/en/mitto/guia-api/mcp",
   "origin": "docs",
-  "tool_count": 81,
+  "tool_count": 83,
   "tools": [
     {
       "name": "list_prospects",
@@ -258,6 +258,18 @@
       "scope": "campaigns:write"
     },
     {
+      "name": "generate_campaign_sequences",
+      "description": "Enroll (if needed) and queue sequence generation for prospects in a draft, paused or active campaign.",
+      "group": "Tools",
+      "scope": "campaigns:write"
+    },
+    {
+      "name": "list_campaign_prospect_sequences",
+      "description": "Each enrolled prospect's active plan and scheduled steps in a campaign.",
+      "group": "Tools",
+      "scope": "campaigns:read"
+    },
+    {
       "name": "run_enrollment_next_step",
       "description": "Run one prospect's next pending step now instead of at its time.",
       "group": "Tools",
@@ -481,13 +493,13 @@
     },
     {
       "name": "get_workspace_settings",
-      "description": "Workspace sending settings: sender name, local part of the from-address, daily email cap, default sign-off and legal footer.",
+      "description": "Workspace defaults: sender, senderLocalPart, daily email cap, sign-off, footer, inboundNotify, and sendWindows (outbound hours per email / LinkedIn / voice).",
       "group": "Tools",
       "scope": "campaigns:read"
     },
     {
       "name": "update_workspace_settings",
-      "description": "Change workspace sending settings (only the fields sent).",
+      "description": "Patch workspace sending settings.",
       "group": "Tools",
       "scope": "campaigns:write"
     }

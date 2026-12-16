@@ -118,6 +118,8 @@ Long lists are truncated to 25 items by default (up to 100 with `limit`) to avoi
 | `get_campaign_activity` | `campaigns:read` | A campaign's latest activity: emails sent, replies, calls, meetings and bounces, newest first. |
 | `activate_campaign` | `campaigns:write` | Activate a campaign. |
 | `relaunch_campaign_sequences` | `campaigns:write` | Start a campaign's current sequence over for some of its prospects, from now (e.g. |
+| `generate_campaign_sequences` | `campaigns:write` | Enroll (if needed) and queue sequence generation for prospects in a draft, paused or active campaign. |
+| `list_campaign_prospect_sequences` | `campaigns:read` | Each enrolled prospect's active plan and scheduled steps in a campaign. |
 | `run_enrollment_next_step` | `campaigns:write` | Run one prospect's next pending step now instead of at its time. |
 | `pause_campaign` | `campaigns:write` | Pause a campaign; its pending steps wait until it is activated again. |
 | `create_campaign` | `campaigns:write` | Create a campaign as a draft (nobody is contacted until activate_campaign). |
@@ -155,8 +157,8 @@ Long lists are truncated to 25 items by default (up to 100 with `limit`) to avoi
 | `duplicate_voice_agent` | `voice-agents:write` | Copy a voice agent as a paused clone without a phone number. |
 | `delete_voice_agent` | `voice-agents:write` | Delete a voice agent. |
 | `take_over_voice_agent` | `voice-agents:write` | Take over an agent that is edited only in ElevenLabs, so Mitto can change it again. |
-| `get_workspace_settings` | `campaigns:read` | Workspace sending settings: sender name, local part of the from-address, daily email cap, default sign-off and legal footer. |
-| `update_workspace_settings` | `campaigns:write` | Change workspace sending settings (only the fields sent). |
+| `get_workspace_settings` | `campaigns:read` | Workspace defaults: sender, senderLocalPart, daily email cap, sign-off, footer, inboundNotify, and sendWindows (outbound hours per email / LinkedIn / voice). |
+| `update_workspace_settings` | `campaigns:write` | Patch workspace sending settings. |
 
 <!-- tools:mitto:end -->
 
