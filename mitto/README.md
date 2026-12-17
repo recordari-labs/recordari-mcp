@@ -116,6 +116,8 @@ Long lists are truncated to 25 items by default (up to 100 with `limit`) to avoi
 | `list_campaigns` | `campaigns:read` | List the campaigns with their status, channels and results. |
 | `get_campaign` | `campaigns:read` | Get one campaign: sequence, segments, channels and results. |
 | `get_campaign_activity` | `campaigns:read` | A campaign's latest activity: emails sent, replies, calls, meetings and bounces, newest first. |
+| `list_workspace_activity` | `workspace-activity:read (or legacy campaigns:read)` | Workspace Activity feed: business events across Mitto (prospects, discovery, campaigns, emails, agent), newest first, paginated (page, limit). |
+| `get_workspace_activity_entry` | `workspace-activity:read (or legacy campaigns:read)` | One activity entry with description and metadata (credits, discovery run id, errors, etc.). |
 | `activate_campaign` | `campaigns:write` | Activate a campaign. |
 | `relaunch_campaign_sequences` | `campaigns:write` | Start a campaign's current sequence over for some of its prospects, from now (e.g. |
 | `generate_campaign_sequences` | `campaigns:write` | Enroll (if needed) and queue sequence generation for prospects in a draft, paused or active campaign. |
@@ -135,6 +137,13 @@ Long lists are truncated to 25 items by default (up to 100 with `limit`) to avoi
 | `create_brand_voice` | `campaigns:write` | Create a brand voice. |
 | `update_brand_voice` | `campaigns:write` | Edit a brand voice (only the fields sent). |
 | `delete_brand_voice` | `campaigns:write` | Delete a brand voice. |
+| `list_products` | `campaigns:read` | Products and offers the workspace sells (positioning context for campaign copy). |
+| `get_product` | `campaigns:read` | One product with documentation and cached excerpt from its URL. |
+| `draft_product_from_website` | `campaigns:write` | Read a product or company page and propose name, summary, value props and offer (nothing saved until create_product). |
+| `create_product` | `campaigns:write` | Add a product to the catalog. |
+| `update_product` | `campaigns:write` | Edit a product (only fields sent). |
+| `delete_product` | `campaigns:write` | Delete a product. |
+| `refresh_product_documentation` | `campaigns:write` | Re-scrape a product's documentationUrl into the cached excerpt. |
 | `list_sending_domains` | `campaigns:read` | The domains campaign emails go out from, with their DNS records, verification and warm-up (emails allowed per day). |
 | `get_sending_domain` | `campaigns:read` | Get one sending domain with its DNS records, verification and warm-up. |
 | `add_sending_domain` | `campaigns:write` | Add a sending domain (a subdomain like mail.acme.com is best). |
